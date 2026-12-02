@@ -1,0 +1,5 @@
+method,fc_fingerprint_acc,fc_stability_r,arousal_state_r2,vasc_leakage_r2
+No_GSR,1.0000,0.949139,0.115429,0.127538
+Mean_GSR,1.0000,0.966413,0.014213,0.023976
+Lag_Adjusted_GSR,1.0000,0.960215,0.014124,0.015744
+Arousal_Preserving_Reg,1.0000,0.957815,0.156527,0.019039
